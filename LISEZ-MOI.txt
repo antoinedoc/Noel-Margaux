@@ -1,0 +1,13 @@
+NOËL POUR MARGAUX — ÉDITION PREMIUM
+
+• Ouvre index.html dans un navigateur récent.
+• Code d’accès : MARGAUX.
+• Le site fonctionne sans installation et s’adapte aux mobiles.
+• Les quatre photos sont intégrées dans le dossier images.
+• Les légendes, vœux, trois mots, décorations du sapin et la progression sont enregistrés dans le navigateur utilisé.
+• Les données enregistrées localement ne sont pas synchronisées entre appareils.
+• Le code d’accès d’un site HTML statique n’est pas une vraie protection : il peut être retrouvé dans le code.
+• Pour publier, dépose le contenu de ce dossier sur un hébergeur de site statique, avec index.html à la racine.
+• La surprise finale est programmée pour le 25 décembre 2026 à 00:00 (heure de Paris).
+
+Cette version conserve le tutoiement, ne contient aucun symbole étoilé et ne propose ni musique ni import de photos.
